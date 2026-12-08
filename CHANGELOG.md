@@ -5,6 +5,50 @@ New entries are added automatically by [`.github/workflows/update-pack.yml`](.gi
 
 ## Unreleased
 
+## 8.7 — 2026-12-08
+
+NeoForge `21.1.268` · [CurseForge file](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130060)
+
+[Detailed changelog](https://github.com/AllTheMods/ATM-10/blob/main/CHANGELOG.md)
+
+**Removed:**
+
+- Just Enough Professions (JEP) (4.0.5)
+- No Chat Reports (1.21.1-v2.9.1)
+- Polymorphic Energistics (0.4.1)
+- Polymorph (1.2.0+1.21.1)
+
+**Added:**
+
+- Environmental Tech (3.3.2)
+- Unrestricted (1.21.1-1.0.0)
+
+**Others:**
+
+- Prevent tick acceleration of EnviroTech blocks (Uncandango)
+- fix: lang file and hide atomic variants (Uncandango)
+- Fix rubber seed recipes to use plural common tag (Uncandango)
+- Fix duplicate BlazBee quest (Uncandango)
+- Blacklist Ice and Fire dragons from containment jars (Uncandango)
+- fix: replace removed Bumblezone quest music disc (Uncandango)
+- Fix missing texture and lang (Drackion)
+- adjust solcarrot so you don't lose the entire progress if you die (John09)
+- Update Polish (pl_pl) quests translation (Pepek94)
+- Automatic enchanting apparatus and imbuement chamber runic multiblock (Ohkills)
+- clear up recipe conflicts (LobsterJonn)
+- Disable starter books from Herbs and Harvest and Astral Sorcery (Uncandango)
+- Update French (fr_fr) quests for 8.6 (aubault83)
+- fix: recognize all forge tiers in introductory quests (Uncandango)
+
+Neoforge Version is ***21.1.268***
+
+**Known Issue**
+
+- If Draconic Evolution items are invisible, enable the builtin resourcepack "Draconic 2D", or disable "hud_batching" on ImmediatlyFast config files
+- If you crash when interacting with Ars Lectern, break it and place again to fix.
+
+**ALWAYS REMEMBER TO BACKUP BEFORE UPDATING**
+
 ## 8.6 — 2026-11-15
 
 NeoForge `21.1.266` · [CurseForge file](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/9620701)
