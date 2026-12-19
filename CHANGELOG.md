@@ -5,6 +5,40 @@ New entries are added automatically by [`.github/workflows/update-pack.yml`](.gi
 
 ## Unreleased
 
+## 8.8 — 2026-12-19
+
+NeoForge `21.1.268` · [CurseForge file](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10433859)
+
+[Detailed changelog](https://github.com/AllTheMods/ATM-10/blob/main/CHANGELOG.md)
+
+**Others:**
+
+- fix: make the Allthemodium dungeon unskippable (Uncandango)
+- fix: resolve Environmental Tech recipe conflicts (Uncandango)
+- fix: filter EnviroTech Void Miner botanic drops (Uncandango)
+- fix: disable ValkyrieLib Digital Guide on first login (Uncandango)
+- fix: disable Schematicannon recipe only on dedicated servers (Uncandango)
+- fix: add Oritech refinery recipes for ATM metals (Uncandango)
+- fix: let the Divinus Orb craft the Tome of Deus Sanguinis (Uncandango)
+- fix: disable Amendments smart pickup persistence (Uncandango)
+- fix: restore MerryMaking gingerbread dough recipe (Uncandango)
+- fix: block Sophisticated Backpacks in Tool Belt slots (Uncandango)
+- Resolve experience gem recipe conflicts between Sauce Lib and Ars Technica (item4)
+- Added clearing recipes for EnviroTech/EnviroCore blocks with data (Rimewing)
+- Add Runic Enchantment Printer (dezignah)
+- Complete Automatic Enchanting Apparatus integration (dezignah)
+- fix: make CTOV structures unskippable (Uncandango)
+- fix: make Repurposed Structures unskippable (Uncandango)
+
+Neoforge Version is ***21.1.268***
+
+**Known Issue**
+
+- If Draconic Evolution items are invisible, enable the builtin resourcepack "Draconic 2D", or disable "hud_batching" on ImmediatlyFast config files
+- If you crash when interacting with Ars Lectern, break it and place again to fix.
+
+**ALWAYS REMEMBER TO BACKUP BEFORE UPDATING**
+
 ## 8.7 — 2026-12-08
 
 NeoForge `21.1.268` · [CurseForge file](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10/files/10130060)
